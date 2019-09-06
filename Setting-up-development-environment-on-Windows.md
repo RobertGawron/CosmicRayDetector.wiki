@@ -13,3 +13,4 @@ First install toolchain to develop hardware.
 2. Run FreeCAD, go toTools -> Addon Manager:
    1. Install _KiCADStepUpModel_.
    2. Install _fasteners_.
+   3. Install _FCGear_.
