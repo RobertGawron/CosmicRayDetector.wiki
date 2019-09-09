@@ -1,3 +1,6 @@
+# OpenSCAD
+* [Color palette used in this OpenSCAD.](https://en.wikipedia.org/wiki/Web_colors)
+
 # FreeCAD
 * [Short introduction: creating sketch, using different shapes and constrains.](https://www.youtube.com/watch?v=3eWlU2Ddl6I)
 * [OpenSCAD - free alternative to FreeCAD.](https://www.openscad.org/)
