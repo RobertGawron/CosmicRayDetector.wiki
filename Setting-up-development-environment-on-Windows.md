@@ -7,10 +7,7 @@
 
 ### Toolchain to develop mechanic
 
-First install toolchain to develop hardware.
-
-1. [Download FreeCAD](https://www.freecadweb.org/downloads.php). Install it.
+1. [Download FreeCAD.](https://www.freecadweb.org/downloads.php) Install it.
 2. Run FreeCAD, go toTools -> Addon Manager:
    1. Install _KiCADStepUpModel_.
-   2. Install _fasteners_.
-   3. Install _FCGear_.
+3. [Download OpenSCAD.](https://www.openscad.org/) Install it.
