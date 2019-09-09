@@ -1,6 +1,6 @@
 # OpenSCAD
-* [Color palette used in this OpenSCAD.](https://en.wikipedia.org/wiki/Web_colors)
 * [OpenSCAD User Manual/The OpenSCAD Language](https://en.wikibooks.org/wiki/OpenSCAD_User_Manual/The_OpenSCAD_Language)
+* [Color palette used in this OpenSCAD.](https://en.wikipedia.org/wiki/Web_colors)
 
 # Movement control
 
