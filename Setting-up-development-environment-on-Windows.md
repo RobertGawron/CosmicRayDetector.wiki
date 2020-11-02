@@ -7,7 +7,4 @@
 
 ### Toolchain to develop mechanic
 
-1. [Download FreeCAD.](https://www.freecadweb.org/downloads.php) Install it.
-2. Run FreeCAD, go toTools -> Addon Manager:
-   1. Install _KiCADStepUpModel_.
-3. [Download OpenSCAD.](https://www.openscad.org/) Install it.
+1. [Download OpenSCAD.](https://www.openscad.org/) Install it.
